@@ -10,19 +10,19 @@ In this project, I analyze how including supplemental materials to aid student l
 ## Graph 1: Line Graph Illustrating Understanding vs Desire for Pre Lecture Videos
 This graph shows the relationship between student belief that pre-lecture videos would aid their learning (1 being "Strongly Disagree" and 7 being "Strongly Agree") and students' current understanding of course material (1 being "Are Lost" and 7 being "Understands Everything"). The graph illustrates a negative correlation, meaning students with lower understanding of course material tend to think that pre-lecture supplemental videos would be useful to their learning.
 
-<img src="static/imgs/graph1.png" alt="Image of Graph 1."  width="500"
+<img src="static/imgs/graph1.png" alt="Image of Graph 1."  width="500"/>
 
 
 ## Graph 2: Distribution of Student Understanding
 This distribution plot displays the distribution of how students are understanding the course material, ranging from 1 to 7 (1 being "Are Lost" and 7 being "Understands Everything"). This distribution suggests that a majority of students do not feel mastery of course content, with clustering around the mid point. This data suggests that there could be gaps in learning, and supplemental materials may be an avenue to explore to supplement struggling students' efforts.
 
-<img src="static/imgs/graph2.png" alt="Image of Graph 2."  width="500"
+<img src="static/imgs/graph2.png" alt="Image of Graph 2."  width="500"/>
 
 
 ## Graph 3: Boxplot of Student Understanding vs Course Difficulty According to Students
 This graph uses a boxplot to display the relationship between how difficult students find the course material (1 being "Very Easy" and 7 being "Very Difficult") and their understanding of the course material (1 being "Are Lost" and 7 being "Understands Everything"). This graph illustrates that students who find the ourse more difficult also display lower levels of understanding. While this may seem intuitive, it suggests an opening for supplemental instructional or explanatory material that could aid struggling students.
 
-<img src="static/imgs/graph3.png" alt="Image of Graph 3."  width="500"
+<img src="static/imgs/graph3.png" alt="Image of Graph 3."  width="500"/>
 
 
 ## Conclusion:
